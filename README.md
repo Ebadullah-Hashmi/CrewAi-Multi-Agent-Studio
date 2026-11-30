@@ -22,11 +22,11 @@ Security Best Practices
 
 License
 
-🌟 Overview
+Overview
 
 Rather than relying on a single monolithic prompt, this project breaks down complex domains—such as content publishing, customer support, B2B sales outreach, event management, financial trading analysis, and job application tailoring—into specialized Crews of collaborating AI agents.
 
-🧠 Core CrewAI Concepts Demonstrated
+Core CrewAI Concepts Demonstrated
 
 This codebase showcases the six foundational pillars of effective agentic systems:
 
@@ -42,7 +42,7 @@ Asynchronous Execution & Context Chaining: Running independent research tasks in
 
 Structured Outputs, Guardrails & Human-in-the-Loop: Enforcing Pydantic schemas (output_json), exporting deliverables (output_file), requiring human review (human_input=True), and orchestrating teams via a manager_llm (Process.hierarchical).
 
-🚀 Included Multi-Agent Workflows
+Included Multi-Agent Workflows
 
 1. Automated Blog Content Creation Crew
 
