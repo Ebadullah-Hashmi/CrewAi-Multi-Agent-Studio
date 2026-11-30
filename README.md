@@ -122,7 +122,7 @@ LLM Integrations: langchain_community==0.0.29, langchain_openai (gpt-3.5-turbo, 
 
 Data Validation: pydantic
 
-⚙️ Installation & Setup
+Installation & Setup
 
 Clone the repository:
 
@@ -141,8 +141,7 @@ Install the required packages:
 
 pip install crewai==0.28.8 crewai_tools==0.1.6 langchain_community==0.0.29 langchain_openai python-dotenv
 
-
-🔑 Environment Configuration
+Environment Configuration
 
 Create a .env file in the root directory of your project and add your API credentials:
 
@@ -154,7 +153,7 @@ HUGGINGFACEHUB_API_TOKEN=your_hf_token_here
 
 Note: Make sure .env is listed in your .gitignore file so your API keys are never pushed to GitHub.
 
-📂 Usage & Project Inputs
+Usage & Project Inputs
 
 If running locally (outside Google Colab), ensure the following local helper paths exist for the corresponding workflows:
 
@@ -179,7 +178,7 @@ tailored_resume.md — Job-specific optimized candidate resume
 
 interview_materials.md — Custom interview questions and talking points
 
-🔒 Security Best Practices
+Security Best Practices
 
 Never hardcode API keys directly inside .py scripts or .ipynb notebooks before committing to version control.
 
@@ -187,6 +186,6 @@ Load environment variables dynamically using python-dotenv (load_dotenv()).
 
 If any API keys were previously exposed in notebook cells, rotate/revoke them immediately from your OpenAI and Serper dashboards.
 
-📄 License
+License
 
 This project is open-source and available under the MIT License.
