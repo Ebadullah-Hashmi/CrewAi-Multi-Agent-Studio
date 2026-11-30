@@ -1,6 +1,7 @@
 crewai==0.28.8
-crewai_tools==0.1.6
-langchain_community==0.0.29
+crewai-tools==0.1.6
+langchain-community==0.0.29
 langchain-openai
-sentence-transformers
-pysqlite3-binary
+huggingface-hub
+pydantic
+ipython
